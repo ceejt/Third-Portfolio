@@ -20,7 +20,7 @@ export const portfolioData = {
 
   status: {
     currently:
-      "Website manager and designer at XGrowth, studying Computer Science at UP Cebu, and building SlipStream and FinFlow.",
+      "Website manager and designer at XGrowth, studying Computer Science at UP Cebu, a GCI World participant, and building SlipStream and FinFlow.",
     previously: "Fullstack developer at InstaCode.",
   },
 
@@ -294,7 +294,8 @@ export const portfolioData = {
   goals: [
     "Join a team as a fullstack or AI integration developer, where I can ship real product features.",
     "Keep building AI-powered tools, such as chat assistants and MCP integrations, and grow toward an AI engineering role.",
-    "I am currently studying and working towards earning my first AWS cloud certification",
+    "I am working toward my first AWS certification.",
+    "I want to take a trip out of the country before I graduate college.",
   ],
 
   afterhours: [
@@ -317,6 +318,27 @@ export const portfolioData = {
       title: "Cars",
       description:
         "Learning how cars are engineered and reviewed. P.S. dream car: Mazda 3",
+    },
+    {
+      title: "Coffee",
+      description: "Hot coffee, every time.",
+    },
+    {
+      title: "Training",
+      description: "Lifting on a 4-day split.",
+    },
+    {
+      title: "Builder heroes",
+      description:
+        "Drawn to scientist, engineer, and builder characters like Tony Stark and Bruce Wayne.",
+    },
+    {
+      title: "Sketching",
+      description: "Practicing sketching since July.",
+    },
+    {
+      title: "Travel",
+      description: "Goal: a trip out of the country before I graduate college.",
     },
   ],
 

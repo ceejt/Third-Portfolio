@@ -23,7 +23,7 @@ const Afterhours = () => {
         {afterhours.map((item, index) => (
           <div
             key={index}
-            className="border-t border-border/40 pt-4"
+            className="border-t border-border/40 pt-4 sm:last:odd:col-span-2"
           >
             <h3 className="font-semibold mb-2">{item.title}</h3>
             <p className="text-h4 text-muted">
